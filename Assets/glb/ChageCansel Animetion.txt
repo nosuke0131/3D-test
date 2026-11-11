@@ -1,0 +1,18 @@
+World
+  Controller
+    Hip
+      Belly
+        Chest
+          Head
+          Left_Arm
+            Left_Forearm
+              Left_Hand
+          Right_Arm
+            Right_Forearm
+              Right_Hand
+      Right_Thigh
+        Right_Leg
+          Right_Foot
+      Left_Thigh
+        Left_Leg
+          Left_Foot
